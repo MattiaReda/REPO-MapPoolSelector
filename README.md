@@ -4,7 +4,11 @@
 
 Choose which extraction maps R.E.P.O. can draw in single player or when you host a lobby. Pick one to practice it, or keep several for a random draw. Shops, arenas and the tutorial stay unchanged.
 
-## Try it on Windows
+## Install with r2modman
+
+In your R.E.P.O. profile, open **Online**, search for **Map Pool Selector** by **MattiaReda** and choose **Download** with dependencies. If you already imported a test ZIP, disable the old copy first. When installed, skip to step 4 below.
+
+## Local ZIP and first launch on Windows
 
 1. Open [r2modman](https://thunderstore.io/c/repo/p/ebkr/r2modman/), choose R.E.P.O. and create a profile.
 2. In **Online**, install [BepInExPack](https://thunderstore.io/c/repo/p/BepInEx/BepInExPack/) and [MenuLib](https://thunderstore.io/c/repo/p/REPOModding/MenuLib/).
@@ -14,7 +18,7 @@ Choose which extraction maps R.E.P.O. can draw in single player or when you host
 
 All maps start enabled. Choices persist across saves in the same profile and apply to the next draw. New maps are included automatically. **Select All** restores the full pool.
 
-If you use Almo's Map Selector, disable it or set it to **Random**. Version 0.1.1 targets R.E.P.O. v0.5.4. In-game verification of this update and testing with unmodded clients are pending.
+If you use Almo's Map Selector, disable it or set it to **Random**. Version 0.1.1 targets R.E.P.O. v0.5.4. Automated in-game tests covered the Italian single-player menu and 155 map draws. Host lobby, pause menu, custom maps and multiplayer clients still need in-game testing.
 
 ## Build and test
 

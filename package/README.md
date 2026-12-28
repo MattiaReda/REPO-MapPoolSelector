@@ -4,7 +4,11 @@
 
 Choose which extraction maps R.E.P.O. can draw in single player or when you host a lobby. Pick one to practice it, or keep several for a random draw. Shops, arenas and the tutorial stay unchanged.
 
-## Try it on Windows
+## Install with r2modman
+
+In your R.E.P.O. profile, open **Online**, search for **Map Pool Selector** by **MattiaReda** and choose **Download** with dependencies. If you already imported a test ZIP, disable the old copy first. When installed, skip to step 4 below.
+
+## Local ZIP and first launch on Windows
 
 1. Open [r2modman](https://thunderstore.io/c/repo/p/ebkr/r2modman/), choose R.E.P.O. and create a profile.
 2. In **Online**, install [BepInExPack](https://thunderstore.io/c/repo/p/BepInEx/BepInExPack/) and [MenuLib](https://thunderstore.io/c/repo/p/REPOModding/MenuLib/).
@@ -14,13 +18,15 @@ Choose which extraction maps R.E.P.O. can draw in single player or when you host
 
 All maps start enabled. Choices persist across saves in the same profile and apply to the next draw. New maps are included automatically. **Select All** restores the full pool.
 
-If you use Almo's Map Selector, disable it or set it to **Random**. Version 0.1.1 targets R.E.P.O. v0.5.4. In-game verification of this update and testing with unmodded clients are pending.
+If you use Almo's Map Selector, disable it or set it to **Random**. Version 0.1.1 targets R.E.P.O. v0.5.4. Automated in-game tests covered the Italian single-player menu and 155 map draws. Host lobby, pause menu, custom maps and multiplayer clients still need in-game testing.
 
 ## Italiano
 
 Scegli le mappe che vuoi giocare. Se ne selezioni due, il gioco sorteggia solo tra quelle due. Se ne selezioni una, giocherai sempre quella. Negozio, arena e tutorial restano invariati.
 
-**Prima volta con le mod?** Segui i passaggi in ordine. Per vedere anche una schermata del gioco, apri la [guida illustrata inclusa nello ZIP](Map%20Pool%20Selector%20-%20Guida%20installazione.html) con il browser.
+**Installazione da r2modman** ? Apri il profilo di R.E.P.O., vai su **Online**, cerca **Map Pool Selector** di **MattiaReda** e premi **Download** includendo le dipendenze. Se hai una copia di prova, disattivala prima. Poi passa al punto 5. Se la mod non compare ancora e hai lo ZIP, segui la procedura qui sotto.
+
+**Prima volta con le mod?** Segui i passaggi in ordine. Per vedere anche una schermata del gioco, apri la **guida illustrata inclusa nello ZIP** con il browser.
 
 ## Hai già la 0.1.0?
 
@@ -93,7 +99,7 @@ Le scelte restano salvate per tutte le partite dello stesso profilo. Le mappe nu
 
 **Giochi con amici?** Il selettore è pensato per chi crea la lobby, cioè l’host. Il pulsante è previsto nella lobby e nel menu di pausa. Le modifiche valgono dalla prossima estrazione. Per le mappe personalizzate assicuratevi di avere contenuti compatibili su tutti i PC.
 
-Versione di prova 0.1.1 per R.E.P.O. v0.5.4 su Windows. Sorteggio verificato in gioco nella versione precedente. Posizione e traduzioni della 0.1.1 verificate con test automatici, ancora da provare in partita.
+Versione di prova 0.1.1 per R.E.P.O. v0.5.4 su Windows. Test automatici in gioco sul menu italiano in giocatore singolo e su 155 sorteggi. Restano da verificare in gioco la lobby, la pausa, le mappe personalizzate e i client multiplayer.
 ## Licenza
 
 Il codice della mod è distribuito con [licenza MIT](https://opensource.org/license/mit). Il file LICENSE è incluso nello ZIP. La licenza riguarda il codice della mod e la relativa documentazione. Il gioco, le immagini del gioco e le dipendenze mantengono le rispettive licenze.
