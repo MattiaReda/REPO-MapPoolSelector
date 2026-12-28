@@ -1,0 +1,7 @@
+.dev/
+tests/smoke-results.txt
+bin/
+obj/
+dist/
+tests/bin/
+tests/obj/

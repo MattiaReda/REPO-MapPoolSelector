@@ -1,0 +1,7 @@
+{
+  "name": "Map_Pool_Selector",
+  "version_number": "0.1.1",
+  "website_url": "https://github.com/MattiaReda/REPO-MapPoolSelector",
+  "description": "Choose a persistent pool of extraction maps for single player or as host. R.E.P.O. handles the random draw.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305", "REPOModding-MenuLib-2.7.0"]
+}
