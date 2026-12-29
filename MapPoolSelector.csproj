@@ -3,7 +3,7 @@
     <TargetFramework>netstandard2.1</TargetFramework>
     <LangVersion>latest</LangVersion>
     <EnableDefaultItems>false</EnableDefaultItems>
-    <Version>0.1.2</Version>
+    <Version>0.1.3</Version>
     <GameDir Condition="'$(GameDir)'==''">$(REPO_GAME_DIR)</GameDir>
     <DebugType>none</DebugType>
     <Managed>$(GameDir)\REPO_Data\Managed</Managed>

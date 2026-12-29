@@ -1,3 +1,8 @@
+# 0.1.3
+
+- Updated the screenshot in English and explained how custom maps are detected. Gameplay is unchanged.
+- Aggiornata la schermata in inglese e chiarito come vengono rilevate le mappe personalizzate. Il funzionamento resta invariato.
+
 # 0.1.2
 
 - English and Italian installation guides now cover the same steps. Added a menu screenshot and clarified how to play a single map. Gameplay is unchanged.

@@ -18,6 +18,6 @@ if ($LASTEXITCODE) {throw 'Tests failed'}
 if ($LASTEXITCODE) {throw 'Build failed'}
 $manifest = Get-Content package/manifest.json -Raw | ConvertFrom-Json
 $zip = "dist/MattiaReda-$($manifest.name)-$($manifest.version_number).zip"
-$files = @('LICENSE','package/manifest.json','package/README.md','package/CHANGELOG.md','package/icon.png','package/Map Pool Selector - Guida installazione.html','bin/Release/netstandard2.1/MapPoolSelector.dll')
+$files = @('LICENSE','package/manifest.json','package/README.md','package/CHANGELOG.md','package/icon.png','package/Map Pool Selector - Installation Guide.html','bin/Release/netstandard2.1/MapPoolSelector.dll')
 Compress-Archive -LiteralPath $files -DestinationPath $zip -Force
 Get-FileHash $zip | Format-List Path,Hash
