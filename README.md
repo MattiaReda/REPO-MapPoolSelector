@@ -6,7 +6,9 @@
 
 Want to play a specific map? **Select just that one.** Prefer a surprise? Pick your favorites and let R.E.P.O. choose randomly among them.
 
-Play solo or choose the maps when you host a lobby. All extraction maps start selected. Shops, arenas and the tutorial stay unchanged.
+Install Map Pool Selector for single player or to host a multiplayer game. Only the host needs it.
+
+All extraction maps start selected. Shops, arenas and the tutorial stay unchanged.
 
 **Custom maps** — Map Pool Selector automatically includes maps added by any mod that registers them in R.E.P.O.’s standard extraction map list. Mods that force their own map choice can override your selection.
 
@@ -32,13 +34,6 @@ Local imports need manual updates. To update, close the game, import the new ZIP
 
 Your selection is shared across saves in the same profile. New maps start enabled. Map names follow the game language when translations exist.
 
-### Help
-
-- **Missing button?** Check the profile and enabled mods, then launch through **Start modded**. In multiplayer, the host controls the selection.
-- **Unexpected map?** Disable Almo’s Map Selector or set it to **Random**.
-- **Playing with friends?** Use compatible custom maps on all PCs. Tested in single player on R.E.P.O. v0.5.4. Lobby, pause menu, individual map packs and multiplayer clients still need in-game verification.
-- **Want to play without mods?** Choose **Start vanilla**. To disable only this mod, close the game and switch it off under **Installed**.
-
 [Report a bug](https://github.com/MattiaReda/REPO-MapPoolSelector/issues) · [MIT license](https://github.com/MattiaReda/REPO-MapPoolSelector/blob/main/LICENSE)
 
 ---
@@ -47,7 +42,9 @@ Your selection is shared across saves in the same profile. New maps start enable
 
 Vuoi giocare una mappa specifica? **Seleziona solo quella.** Preferisci una sorpresa? Scegli le tue preferite e lascia che R.E.P.O. sorteggi tra quelle selezionate.
 
-Puoi scegliere le mappe in giocatore singolo o quando crei la lobby. All’inizio tutte le mappe di estrazione sono attive. Negozio, arena e tutorial restano invariati.
+Installa Map Pool Selector per giocare da solo o ospitare una partita. In multiplayer serve solo all’host.
+
+All’inizio tutte le mappe di estrazione sono attive. Negozio, arena e tutorial restano invariati.
 
 **Mappe personalizzate** Map Pool Selector include automaticamente le mappe di tutte le mod che le aggiungono all’elenco standard delle mappe di estrazione di R.E.P.O. Le mod che impongono una mappa possono ignorare la selezione.
 
@@ -68,12 +65,5 @@ Gli aggiornamenti delle mod importate vanno installati a mano. Chiudi il gioco, 
 3. Premi **Applica**. Riapri **Mappe** per controllare la selezione. Le modifiche valgono dal prossimo sorteggio. **Annulla** scarta le modifiche. **Seleziona tutte → Applica** ripristina tutte le mappe.
 
 La selezione vale per tutti i salvataggi dello stesso profilo. Le nuove mappe vengono incluse automaticamente. I nomi seguono la lingua del gioco quando la traduzione è disponibile.
-
-### Assistenza
-
-- **Pulsante assente?** Verifica profilo e mod attive, poi avvia con **Start modded**. In multiplayer sceglie chi ospita la partita.
-- **È uscita una mappa esclusa?** Disattiva Map Selector di Almo oppure impostalo su **Random**.
-- **Giochi con amici?** Usate mappe personalizzate compatibili su tutti i PC. Mod provata in giocatore singolo su R.E.P.O. v0.5.4. Lobby, pausa, singoli pacchetti di mappe e client multiplayer restano da verificare in gioco.
-- **Vuoi giocare senza mod?** Scegli **Start vanilla**. Per disattivare solo questa mod, chiudi il gioco e spegnila in **Installed**.
 
 [Segnala un problema](https://github.com/MattiaReda/REPO-MapPoolSelector/issues) · [Licenza MIT](https://github.com/MattiaReda/REPO-MapPoolSelector/blob/main/LICENSE)

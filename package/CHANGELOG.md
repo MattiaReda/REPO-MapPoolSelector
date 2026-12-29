@@ -1,3 +1,8 @@
+# 0.1.4
+
+- Clarified who needs the mod. Gameplay is unchanged.
+- Chiarito chi deve installare la mod. Funzionamento invariato.
+
 # 0.1.3
 
 - Updated the screenshot in English and explained how custom maps are detected. Gameplay is unchanged.
