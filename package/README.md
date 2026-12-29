@@ -6,15 +6,15 @@
 
 Want to play a specific map? **Select just that one.** Prefer a surprise? Pick your favorites and let R.E.P.O. choose randomly among them.
 
-Install Map Pool Selector for single player or to host a multiplayer game. Only the host needs it.
+Install Map Pool Selector for single player or to host a multiplayer game. **Multiplayer tested with the mod installed only on the host’s PC.**
 
 All extraction maps start selected. Shops, arenas and the tutorial stay unchanged.
 
 **Custom maps** — Map Pool Selector automatically includes maps added by any mod that registers them in R.E.P.O.’s standard extraction map list. Mods that force their own map choice can override your selection.
 
-![Map selection / Selezione mappe](https://raw.githubusercontent.com/MattiaReda/REPO-MapPoolSelector/main/docs/maps.png)
+![Map selection / Selezione mappe](https://raw.githubusercontent.com/MattiaReda/REPO-MapPoolSelector/v0.1.5/docs/maps.png)
 
-[View all maps selected / Vedi tutte le mappe selezionate](https://raw.githubusercontent.com/MattiaReda/REPO-MapPoolSelector/main/docs/all-maps.png)
+[Single player / Giocatore singolo](https://raw.githubusercontent.com/MattiaReda/REPO-MapPoolSelector/v0.1.5/docs/saves.png) · [Host lobby / Lobby dell’host](https://raw.githubusercontent.com/MattiaReda/REPO-MapPoolSelector/v0.1.5/docs/lobby.png)
 
 ### Install on Windows
 
@@ -28,7 +28,7 @@ Local imports need manual updates. To update, close the game, import the new ZIP
 
 ### Choose your maps
 
-1. In single player, open **Maps** at the top right of the saved games screen. Hosts can also look for **Maps** in the lobby near **Invite** or in the pause menu.
+1. In single player, open **Maps** at the top right of the saved games screen. Hosts can also look for **Maps** in the lobby above **Settings** or in the pause menu.
 2. Click **Deselect All**, then click one or more map names. A check mark **[X]** shows each selected map. **Apply** becomes available when at least one is selected.
 3. Press **Apply**. Reopen **Maps** to check your selection. Changes start at the next draw. **Cancel** discards edits. **Select All → Apply** restores all maps.
 
@@ -42,11 +42,11 @@ Your selection is shared across saves in the same profile. New maps start enable
 
 Vuoi giocare una mappa specifica? **Seleziona solo quella.** Preferisci una sorpresa? Scegli le tue preferite e lascia che R.E.P.O. sorteggi tra quelle selezionate.
 
-Installa Map Pool Selector per giocare da solo o ospitare una partita. In multiplayer serve solo all’host.
+Installa Map Pool Selector per giocare da solo o ospitare una partita. **Multiplayer verificato con la mod installata solo sul PC dell’host.**
 
 All’inizio tutte le mappe di estrazione sono attive. Negozio, arena e tutorial restano invariati.
 
-**Mappe personalizzate** Map Pool Selector include automaticamente le mappe di tutte le mod che le aggiungono all’elenco standard delle mappe di estrazione di R.E.P.O. Le mod che impongono una mappa possono ignorare la selezione.
+**Mappe personalizzate** — Map Pool Selector include automaticamente le mappe di tutte le mod che le aggiungono all’elenco standard delle mappe di estrazione di R.E.P.O. Le mod che impongono una mappa possono ignorare la selezione.
 
 ### Installazione su Windows
 
@@ -60,7 +60,7 @@ Gli aggiornamenti delle mod importate vanno installati a mano. Chiudi il gioco, 
 
 ### Scegli le mappe
 
-1. In giocatore singolo apri **Mappe** in alto a destra nella schermata **Partite salvate**. Se ospiti la partita, cerca **Mappe** anche in lobby vicino a **Invita** o nel menu di pausa.
+1. In giocatore singolo apri **Mappe** in alto a destra nella schermata **Partite salvate**. Se ospiti la partita, cerca **Mappe** anche in lobby sopra **Impostazioni** o nel menu di pausa.
 2. Premi **Deseleziona tutte**, poi clicca sul nome di una o più mappe. Una **[X]** indica ogni mappa selezionata. **Applica** si attiva quando ne scegli almeno una.
 3. Premi **Applica**. Riapri **Mappe** per controllare la selezione. Le modifiche valgono dal prossimo sorteggio. **Annulla** scarta le modifiche. **Seleziona tutte → Applica** ripristina tutte le mappe.
 

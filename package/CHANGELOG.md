@@ -1,3 +1,8 @@
+# 0.1.5
+
+- Centered Maps above Settings in the lobby when space allows.
+- In lobby, Mappe è centrato sopra Impostazioni quando lo spazio lo consente.
+
 # 0.1.4
 
 - Clarified who needs the mod. Gameplay is unchanged.

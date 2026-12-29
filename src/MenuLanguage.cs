@@ -52,6 +52,34 @@ internal sealed class LobbyPlacement : MonoBehaviour
     internal MenuPageLobby lobby;
     readonly Vector3[] corners = new Vector3[4];
     REPOButton[] peers;
+    MenuButton[] nativeButtons;
+
+    // Settings has no field on MenuPageLobby. Find the middle button by row, independent of language.
+    float ColumnCenter(Rect customize, Rect invite)
+    {
+        if (!lobby.leaveButton || !lobby.startButton)
+            return (customize.center.x + invite.center.x) / 2;
+        var leave = Bounds((RectTransform)lobby.leaveButton.transform);
+        var start = Bounds((RectTransform)lobby.startButton.transform);
+        float center = (leave.center.x + start.center.x) / 2;
+        float nearest = float.PositiveInfinity;
+        float result = center;
+        nativeButtons ??= Array.FindAll(lobby.GetComponentsInChildren<MenuButton>(true),
+            item => !item.GetComponent<REPOButton>());
+        foreach (var item in nativeButtons)
+        {
+            if (!item || !item.isActiveAndEnabled || item == lobby.leaveButton || item == lobby.startButton)
+                continue;
+            var rect = Bounds((RectTransform)item.transform);
+            if (rect.center.x <= leave.center.x || rect.center.x >= start.center.x ||
+                Mathf.Abs(rect.center.y - leave.center.y) > leave.height / 2) continue;
+            float distance = Mathf.Abs(rect.center.x - center);
+            if (distance >= nearest) continue;
+            nearest = distance;
+            result = rect.center.x;
+        }
+        return result;
+    }
 
     Rect Bounds(RectTransform rect)
     {
@@ -76,7 +104,7 @@ internal sealed class LobbyPlacement : MonoBehaviour
         if (own.width <= 0 || invite.width <= 0) return;
         // Reserve room for the badge next to Customize.
         var pos = MenuRules.Position(left.xMax + 18, invite.xMin, invite.xMax,
-            invite.yMin, invite.yMax, own.width, own.height, false);
+            invite.yMin, invite.yMax, own.width, own.height, false, ColumnCenter(left, invite));
         peers ??= lobby.GetComponentsInChildren<REPOButton>(true);
         var proposed = new Rect(pos.x-own.width/2-5, pos.y-own.height/2-3, own.width+10, own.height+6);
         foreach (var other in peers)

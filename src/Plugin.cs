@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace MapPoolSelector;
 
-[BepInPlugin(Id, "Map Pool Selector", "0.1.4")]
+[BepInPlugin(Id, "Map Pool Selector", "0.1.5")]
 [BepInDependency("nickklmao.menulib", "2.7.0")]
 public sealed class Plugin : BaseUnityPlugin
 {

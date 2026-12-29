@@ -30,13 +30,16 @@ Check(MenuRules.Title("Titolo","Title","ID")=="Titolo", "localized name");
 Check(MenuRules.Title(null,"Custom","ID")=="Custom" && MenuRules.Title(" ",null,"ID")=="ID", "custom map fallbacks");
 var place = MenuRules.Position(122,257,310,45,65,58,20,false);
 Check(place.x==189.5f && place.y==55, "between Customize and Invite");
+Check(MenuRules.Position(122,257,310,45,65,58,20,false,174)==(174f,55f), "Maps centered over Settings");
+Check(MenuRules.Position(122,257,310,45,65,58,20,false,130).x==160, "protect Customize badge");
+Check(MenuRules.Position(122,257,310,45,65,58,20,false,240).x==219, "protect Invite");
 var narrow = MenuRules.Position(220,257,310,45,65,58,20,false);
 Check(narrow.y-10>=74 && narrow.x+29==310, "narrow row");
 Check(MenuRules.Position(122,257,310,45,65,58,20,true).y==narrow.y, "occupied by another mod");
 for (int gap=0;gap<200;gap++)
 for (int width=35;width<135;width++)
 {
-    var p1=MenuRules.Position(200-gap,200,270,45,65,width,20,false);
+    var p1=MenuRules.Position(200-gap,200,270,45,65,width,20,false,145);
     if (p1.y-10<74 && (p1.x-width/2f<200-gap+9 || p1.x+width/2f>191))
         throw new Exception("button overlap");
 }

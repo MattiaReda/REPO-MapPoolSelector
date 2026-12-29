@@ -15,11 +15,15 @@ internal static class MenuRules
 
     // Centres in the common parent coordinate system, independent of resolution and pivot.
     internal static (float x, float y) Position(float leftEdge, float inviteLeft,
-        float inviteRight, float bottom, float top, float width, float height, bool occupied)
+        float inviteRight, float bottom, float top, float width, float height, bool occupied, float? preferredX = null)
     {
         const float gap = 9;
         if (!occupied && inviteLeft - leftEdge >= width + 2 * gap)
-            return ((leftEdge + inviteLeft) / 2, (bottom + top) / 2);
+        {
+            float x = preferredX ?? (leftEdge + inviteLeft) / 2;
+            return (Math.Clamp(x, leftEdge + gap + width / 2, inviteLeft - gap - width / 2),
+                (bottom + top) / 2);
+        }
         return (inviteRight - width / 2, top + gap + height / 2);
     }
 }
